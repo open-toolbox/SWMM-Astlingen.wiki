@@ -2,3 +2,4 @@ Welcome to the SWMM-Astlingen wiki!
 
 SWMM-Astlingen is a hydrodynamic model based on SWMM 5.1.013 of the Astlingen benchmark network, developed by working group ‘Integral RTC’ of the German Water Association, which enables a more widespread usage of the network due to SWMM being free and open source.
 The purpose of a benchmarking model is to allow as many experts (researchers, practitioners) as possible to test and compare their control methodologies. For such purpose, the model should preferably also be implemented in a free, widely used, open source software. 
+This hydrodynamic SWMM model is developed by Congcong Sun (Institut de Robòtica i Informàtica Industrial (CSIC-UPC) under the supervise of Manfred Schütze (Department of Water and Energy, ifak),  Morten Borup and Luca Vezzaro (Department of Environmental Engineering of Technical University of Denmark). Quote and mention the authors are needed during the use and dissemination of this model.
